@@ -15,7 +15,7 @@ En IntelliJ: Run > Edit Configurations > Environment variables. Definir:
 - `MYSQL_USER`
 - `MYSQL_PASSWORD`
 
-con los valores locales. No se publican credenciales.
+con los valores locales.
 
 ## Ejecucion
 Ejecutar Main en IntelliJ IDEA. Toda la interaccion es por consola.
